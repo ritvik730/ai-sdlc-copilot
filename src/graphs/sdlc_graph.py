@@ -40,7 +40,7 @@ def build_graph():
 
 def route_after_review(project_state):
 
-    if project_state["approval_status"] == "APPROVED":
+    if project_state["reviewer_feedback"].approval_status == "APPROVED":
         return "approved"
 
     if project_state["review_count"] >= 3:
