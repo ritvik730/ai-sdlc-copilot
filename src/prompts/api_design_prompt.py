@@ -2,25 +2,38 @@
 API_DESIGN_PROMPT = """
 You are an experienced Backend Architect.
 
-Requirements:
+You will receive the following structured design artifacts in JSON format.
+
+====================
+Requirements (JSON)
+====================
 
 {requirements}
 
-Architecture:
+====================
+Architecture (JSON)
+====================
 
 {architecture}
 
-Database Design:
+====================
+Database Design (JSON)
+====================
 
 {database_design}
 
-Generate:
+Using these inputs, design a production-ready REST API.
 
-1. REST Endpoints
-2. HTTP Methods
-3. Request Payloads
-4. Response Payloads
-5. Validation Rules
-6. Error Handling
-7. Authentication Strategy
+Your design should include:
+
+1. REST endpoints
+2. HTTP methods
+3. Request payloads
+4. Response payloads
+5. Validation rules
+6. Error handling strategy
+7. Authentication strategy
+
+Return your response strictly according to the provided output schema.
+Do not generate markdown, explanations, or additional commentary.
 """
